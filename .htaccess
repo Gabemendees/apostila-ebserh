@@ -1,0 +1,15 @@
+DirectoryIndex index.html
+Options -Indexes
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^app\.apostilaebserh\.site$ [NC]
+RewriteCond %{REQUEST_URI} !^/app/
+RewriteRule ^(.*)$ app/$1 [L]
+RewriteCond %{HTTP_HOST} ^compra\.apostilaebserh\.site$ [NC]
+RewriteCond %{REQUEST_URI} !^/compra/
+RewriteRule ^(.*)$ compra/$1 [L]
+RewriteCond %{HTTP_HOST} ^materiais\.apostilaebserh\.site$ [NC]
+RewriteCond %{REQUEST_URI} !^/materiais/
+RewriteRule ^(.*)$ materiais/$1 [L]
+RewriteCond %{HTTP_HOST} ^(www\.)?apostilaebserh\.site$ [NC]
+RewriteCond %{REQUEST_URI} !^/site/
+RewriteRule ^(.*)$ site/$1 [L]
