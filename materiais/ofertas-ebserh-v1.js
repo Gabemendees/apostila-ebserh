@@ -26,6 +26,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href]');
   };
   const data = offers[route];
   if (!data) return;
+  const tracking=document.createElement('script');tracking.async=true;tracking.src="https://deuroi.com.br/utm/pxcaff7xak5w6jfzugx434st.js";document.head.append(tracking);
   document.title = data.name + ' | Elite Concurso';
   document.body.replaceChildren();
   document.body.className = 'material-offer';
