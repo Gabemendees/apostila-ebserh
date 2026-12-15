@@ -10,7 +10,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href]');
       description: '233 faixas de revisão resumida e adaptada da apostila, organizadas por matéria.',
       features: ['Revise os tópicos em resumos narrados', 'Aproveite trajetos e intervalos para estudar', 'Retome os assuntos sem precisar abrir o PDF', 'Ouça novamente os temas que precisam de reforço', 'Áudios separados por matéria para facilitar sua rotina', 'Complemente a leitura com uma nova forma de revisão'],
       downsellPrice: '19,90', downsellCheckout: "https://pay.wiapy.com/checkout/6b213ee38e5ac86a66ba05f1",
-      price: '37,00', video: null,
+      price: '37,00', video: "vsl-audiobook-ebserh",
       checkout: "https://pay.wiapy.com/checkout/6b213ec28e5ac86a66b9fac5"
     },
     'mapas-mentais': {
@@ -20,7 +20,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href]');
       description: '150 mapas mentais em PDF, organizados por matéria, para revisar os conteúdos de forma visual.',
       features: ['Revise com 150 mapas mentais em PDF', 'Encontre os assuntos organizados por matéria', 'Visualize conceitos e suas conexões', 'Retome os pontos principais de cada tema', 'Consulte no celular ou imprima para revisar', 'Use uma revisão visual para complementar a apostila'],
       downsellPrice: '14,90', downsellCheckout: "https://pay.wiapy.com/checkout/6b213ea189fd16daef480894",
-      price: '27,00', video: null,
+      price: '27,00', video: "vsl-mapas-mentais-ebserh",
       checkout: "https://pay.wiapy.com/checkout/6b213e7c8e5ac86a66b9def0"
     }
   };
