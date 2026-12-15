@@ -34,7 +34,7 @@
     const gallery = button.closest('.moving-gallery');
     if (gallery && performance.now() < Number(gallery.dataset.blockClickUntil || 0)) return;
     const image = document.querySelector('#lightbox-image');
-    image.src = button.dataset.image; image.alt = button.querySelector('img').alt;
+    image.src = button.dataset.image; image.alt = button.querySelector('img').alt; document.querySelector('#lightbox-crop').style.cssText=button.dataset.cropStyle;
     open(lightbox, button);
   });
   function gallery(root) {
